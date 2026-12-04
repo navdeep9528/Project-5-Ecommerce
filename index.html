@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Online Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <h1>ShopEase 🛍️</h1>
+    <a href="#cart">My Cart 🛒 <span id="cart-count">0</span></a>
+  </div>
+</header>
+
+<section class="hero">
+  <h2>Welcome to ShopEase</h2>
+  <p>Find your favourite products at amazing prices.</p>
+  <a href="#products" class="shop-btn">Shop Now</a>
+</section>
+
+<main>
+  <section id="products">
+    <h2>Our Products</h2>
+    <div id="product-list" class="product-grid"></div>
+  </section>
+
+  <section id="cart">
+    <h2>Shopping Cart</h2>
+    <div id="cart-items"></div>
+    <div id="cart-summary">
+      <p>Subtotal: <span id="subtotal">₹0</span></p>
+      <p>Delivery: <span id="delivery">₹0</span></p>
+      <h3>Total: <span id="total">₹0</span></h3>
+      <button id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </section>
+</main>
+
+<dialog id="checkout-modal">
+  <h2>Order Summary 🎉</h2>
+  <div id="checkout-details"></div>
+  <p><strong id="checkout-total"></strong></p>
+  <p>This is a demo checkout. No payment is taken.</p>
+  <button id="confirm-btn">Confirm Demo Order</button>
+  <button id="close-btn">Close</button>
+</dialog>
+
+<footer>
+  <p>© 2026 ShopEase. All rights reserved.</p>
+  <p>Demo Shopping Website | Project 5</p>
+</footer>
+
+</body>
+</html>
